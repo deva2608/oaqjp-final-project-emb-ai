@@ -1,1 +1,3 @@
-# Repository for final project
+# Final project
+
+Emotion Detection Using IBM Watson NLP and Flask.
